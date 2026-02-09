@@ -113,10 +113,9 @@ actor NoteClusteringService {
             var count = 0
             for w1 in keywords1 {
                 for w2 in keywords2 {
-                    if let dist = embedding.distance(between: w1, and: w2) {
-                        totalSim += max(0, 1.0 - dist)
-                        count += 1
-                    }
+                    let dist = embedding.distance(between: w1, and: w2)
+                    totalSim += max(0, 1.0 - dist)
+                    count += 1
                 }
             }
             embeddingSimilarity = count > 0 ? totalSim / Double(count) : 0.0

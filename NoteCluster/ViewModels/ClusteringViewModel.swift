@@ -48,8 +48,8 @@ class ClusteringViewModel {
         for cluster in clusters {
             let project = Project(
                 name: cluster.projectName,
-                topKeywords: cluster.keywords,
-                color: Project.availableColors.randomElement() ?? "blue"
+                color: Project.availableColors.randomElement() ?? "blue",
+                topKeywords: cluster.keywords
             )
             modelContext.insert(project)
 
