@@ -6,7 +6,6 @@ struct NoteClusterApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Note.self,
-            Project.self,
         ])
         let modelConfiguration = ModelConfiguration(
             schema: schema,

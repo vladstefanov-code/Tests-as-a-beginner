@@ -4,7 +4,6 @@ import PencilKit
 struct PencilCanvasView: UIViewRepresentable {
     @Binding var drawing: PKDrawing
     @Binding var toolPickerIsActive: Bool
-    var onDrawingChanged: ((PKDrawing) -> Void)?
 
     func makeUIView(context: Context) -> PKCanvasView {
         let canvasView = PKCanvasView()
@@ -45,7 +44,6 @@ struct PencilCanvasView: UIViewRepresentable {
 
         func canvasViewDrawingDidChange(_ canvasView: PKCanvasView) {
             parent.drawing = canvasView.drawing
-            parent.onDrawingChanged?(canvasView.drawing)
         }
     }
 }

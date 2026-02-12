@@ -9,36 +9,20 @@
 /* Begin PBXBuildFile section */
 		A10000010000000000000001 /* NoteClusterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001; };
 		A10000010000000000000002 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000002; };
-		A10000010000000000000003 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000003; };
 		A10000010000000000000004 /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000004; };
 		A10000010000000000000005 /* NoteListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000005; };
-		A10000010000000000000006 /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000006; };
-		A10000010000000000000007 /* ProjectDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000007; };
 		A10000010000000000000008 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000008; };
-		A10000010000000000000009 /* NotesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000009; };
-		A10000010000000000000010 /* ClusteringViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000010; };
-		A10000010000000000000011 /* HandwritingRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000011; };
-		A10000010000000000000012 /* NoteClusteringService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000012; };
 		A10000010000000000000013 /* PencilCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000013; };
-		A10000010000000000000014 /* NoteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000014; };
 		A10000010000000000000015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000015; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		A20000010000000000000001 /* NoteClusterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteClusterApp.swift; sourceTree = "<group>"; };
 		A20000010000000000000002 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
-		A20000010000000000000003 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
 		A20000010000000000000004 /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
 		A20000010000000000000005 /* NoteListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteListView.swift; sourceTree = "<group>"; };
-		A20000010000000000000006 /* ProjectListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
-		A20000010000000000000007 /* ProjectDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectDetailView.swift; sourceTree = "<group>"; };
 		A20000010000000000000008 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		A20000010000000000000009 /* NotesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesViewModel.swift; sourceTree = "<group>"; };
-		A20000010000000000000010 /* ClusteringViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClusteringViewModel.swift; sourceTree = "<group>"; };
-		A20000010000000000000011 /* HandwritingRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandwritingRecognizer.swift; sourceTree = "<group>"; };
-		A20000010000000000000012 /* NoteClusteringService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteClusteringService.swift; sourceTree = "<group>"; };
 		A20000010000000000000013 /* PencilCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PencilCanvasView.swift; sourceTree = "<group>"; };
-		A20000010000000000000014 /* NoteDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteDetailView.swift; sourceTree = "<group>"; };
 		A20000010000000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A30000010000000000000001 /* NoteCluster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NoteCluster.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -69,8 +53,6 @@
 				A20000010000000000000008 /* ContentView.swift */,
 				A50000010000000000000003 /* Models */,
 				A50000010000000000000004 /* Views */,
-				A50000010000000000000005 /* ViewModels */,
-				A50000010000000000000006 /* Services */,
 				A20000010000000000000015 /* Assets.xcassets */,
 			);
 			path = NoteCluster;
@@ -80,7 +62,6 @@
 			isa = PBXGroup;
 			children = (
 				A20000010000000000000002 /* Note.swift */,
-				A20000010000000000000003 /* Project.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -90,30 +71,9 @@
 			children = (
 				A20000010000000000000004 /* CanvasView.swift */,
 				A20000010000000000000005 /* NoteListView.swift */,
-				A20000010000000000000006 /* ProjectListView.swift */,
-				A20000010000000000000007 /* ProjectDetailView.swift */,
 				A20000010000000000000013 /* PencilCanvasView.swift */,
-				A20000010000000000000014 /* NoteDetailView.swift */,
 			);
 			path = Views;
-			sourceTree = "<group>";
-		};
-		A50000010000000000000005 /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				A20000010000000000000009 /* NotesViewModel.swift */,
-				A20000010000000000000010 /* ClusteringViewModel.swift */,
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		A50000010000000000000006 /* Services */ = {
-			isa = PBXGroup;
-			children = (
-				A20000010000000000000011 /* HandwritingRecognizer.swift */,
-				A20000010000000000000012 /* NoteClusteringService.swift */,
-			);
-			path = Services;
 			sourceTree = "<group>";
 		};
 		A50000010000000000000007 /* Products */ = {
@@ -195,18 +155,10 @@
 			files = (
 				A10000010000000000000001 /* NoteClusterApp.swift in Sources */,
 				A10000010000000000000002 /* Note.swift in Sources */,
-				A10000010000000000000003 /* Project.swift in Sources */,
 				A10000010000000000000004 /* CanvasView.swift in Sources */,
 				A10000010000000000000005 /* NoteListView.swift in Sources */,
-				A10000010000000000000006 /* ProjectListView.swift in Sources */,
-				A10000010000000000000007 /* ProjectDetailView.swift in Sources */,
 				A10000010000000000000008 /* ContentView.swift in Sources */,
-				A10000010000000000000009 /* NotesViewModel.swift in Sources */,
-				A10000010000000000000010 /* ClusteringViewModel.swift in Sources */,
-				A10000010000000000000011 /* HandwritingRecognizer.swift in Sources */,
-				A10000010000000000000012 /* NoteClusteringService.swift in Sources */,
 				A10000010000000000000013 /* PencilCanvasView.swift in Sources */,
-				A10000010000000000000014 /* NoteDetailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
